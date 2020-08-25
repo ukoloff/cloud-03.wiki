@@ -1,0 +1,3 @@
+- https://vkr.urfu.ru/index.php/index/about
+- https://grammarware.net/text/syutkin/MathInLaTeX.pdf
+- https://www.coursera.org/learn/latex
