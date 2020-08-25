@@ -1,4 +1,4 @@
 - https://vkr.urfu.ru/index.php/index/about
-- https://www.intuit.ru/studies/courses/1137/137/lecture/3841?page=5 ?
+- https://www.intuit.ru/studies/courses/1137/137/info
 - https://grammarware.net/text/syutkin/MathInLaTeX.pdf
 - https://www.coursera.org/learn/latex
